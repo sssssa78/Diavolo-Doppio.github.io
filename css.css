@@ -46,7 +46,7 @@ a:hover, a:active {
     background-color: rgb(255, 196, 32);
     background-image: linear-gradient(to bottom, rgb(209, 195, 4), rgb(234, 121, 92));    
     color: rgb(246, 226, 218);
-    padding: 1.5em;
+    padding: 1em;
 }
 .bg{
    color:  linear-gradient(to bottom, rgb(209, 154, 4), rgb(250, 3, 3));    
@@ -124,11 +124,11 @@ blockquote {
 @media screen and (min-width:48em) {
     .col-2 {
         grid-template-columns: 1fr 1fr;
-        gap: 2em;
+
     }
     .col-3 {
         grid-template-columns: 1fr 1fr 1fr;
-        gap: 1em;
+
         row-gap: 1em;
     }
     header h1 {
@@ -142,14 +142,14 @@ blockquote {
     }
     .col-21 {
         grid-template-columns: 2fr 1fr;
-        gap:2em
+
     }
     picture{
         margin-bottom: -0px;
     }
     .col-2 {
         grid-template-columns: 1fr 1fr;
-        gap: 2em;
+
     }
 
 }
@@ -175,6 +175,7 @@ blockquote {
     }
     .col-2 {
         grid-template-columns: 1fr 1fr;
-        gap: 2em;
+
     }
+
 }
